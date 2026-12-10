@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'app_interactions.dart';
 import 'app_ui.dart';
 import 'bookmark_library_page.dart';
+import 'cloud_sync_settings_page.dart';
 import 'reading_statistics_page.dart';
 import 'catalog.dart';
 import 'dock_layout.dart';
@@ -126,7 +127,7 @@ class MyPage extends StatelessWidget {
                               AppText(
                                 account?.authenticated == true
                                     ? profile?.displayName ?? '文库账号'
-                                    : '登录文库账号',
+                                    : '墨邻',
                                 style: const TextStyle(
                                   fontSize: 20,
                                   fontWeight: FontWeight.w600,
@@ -146,7 +147,7 @@ class MyPage extends StatelessWidget {
                                                 : features.shelfSync!.syncedAt != null
                                                 ? '\n书架已与文库同步'
                                                 : ''}'
-                                    : '轻小说文库账号 · 云书架与每日签到',
+                                    : '本地阅读 · 云端同步',
                                 style: TextStyle(
                                   fontSize: 12,
                                   height: 1.6,
@@ -220,6 +221,18 @@ class MyPage extends StatelessWidget {
                       showHeader: false,
                     ),
                   ),
+                  reduceMotion: state.reduceMotion,
+                ),
+              ),
+              const SizedBox(height: 14),
+              FeatureEntry(
+                key: const ValueKey('my-cloud-sync'),
+                title: '同步到云端',
+                subtitle: 'Dropbox / WebDAV / FTP',
+                icon: CupertinoIcons.cloud_upload,
+                onTap: () => pushNovelPage<void>(
+                  context,
+                  const CloudSyncSettingsPage(),
                   reduceMotion: state.reduceMotion,
                 ),
               ),
