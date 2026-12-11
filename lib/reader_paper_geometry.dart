@@ -20,10 +20,12 @@ class ReaderPaperMesh {
 }
 
 class ReaderPaperGeometry {
-  ReaderPaperGeometry({Size? size, double? gap, double? width, double? height, this.progress = 0}) : size = size ?? Size(width ?? 0, height ?? 0), gap = gap ?? 0;
+  ReaderPaperGeometry({Size? size, double? gap, double? width, double? height, this.progress = 0, this.touchY = 0, this.touchX = 0}) : size = size ?? Size(width ?? 0, height ?? 0), gap = gap ?? 0;
   final Size size;
   final double gap;
   final double progress;
+  final double touchY;
+  final double touchX;
   double get lift => 0;
   Path get sheet => Path();
   ReaderPaperMesh get front => ReaderPaperMesh();
