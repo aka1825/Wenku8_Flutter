@@ -10,18 +10,17 @@ class LocalScanCandidate {
   final dynamic uri;
   final dynamic document;
   final dynamic file;
-  @override
-  dynamic noSuchMethod(Invocation invocation) => null;
 }
 
 class LocalScanResult {
-  const LocalScanResult({this.candidates = const [], this.books = const [], this.files = const [], this.documents = const [], this.entries = const [], this.snapshot, this.total = 0, this.scanned = 0, this.skipped = 0, this.errors = const [], this.notices = const [], this.directory, this.root, this.granted = false});
+  const LocalScanResult({this.candidates = const [], this.books = const [], this.files = const [], this.documents = const [], this.entries = const [], this.snapshot, this.report, this.total = 0, this.scanned = 0, this.skipped = 0, this.errors = const [], this.notices = const [], this.directory, this.root, this.granted = false});
   final List<dynamic> candidates;
   final List<dynamic> books;
   final List<dynamic> files;
   final List<dynamic> documents;
   final List<dynamic> entries;
   final dynamic snapshot;
+  final dynamic report;
   final int total;
   final int scanned;
   final int skipped;
@@ -30,11 +29,10 @@ class LocalScanResult {
   final dynamic directory;
   final dynamic root;
   final bool granted;
+  String get summary => '';
   bool get isEmpty => candidates.isEmpty;
   bool get isNotEmpty => candidates.isNotEmpty;
   int get length => candidates.length;
-  @override
-  dynamic noSuchMethod(Invocation invocation) => null;
 }
 
-Future<LocalScanResult> scanLocalBooks({dynamic context, dynamic repository, dynamic directory, dynamic root, dynamic onProgress, dynamic existing, dynamic books, dynamic extensions, dynamic recursive, dynamic settings}) async => const LocalScanResult();
+Future<LocalScanResult> scanLocalBooks({dynamic context, dynamic repository, dynamic directory, dynamic root, dynamic documents, dynamic onProgress, dynamic existing, dynamic books, dynamic extensions, dynamic recursive, dynamic settings}) async => const LocalScanResult();
