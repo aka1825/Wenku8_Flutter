@@ -4,7 +4,7 @@ typedef LocalImportVolume = ({int bookId, String title});
 
 class LocalImportReport {
   const LocalImportReport({this.bookIds = const [], this.added = 0, this.existing = 0, this.failures = const [], this.notices = const [], this.skipped = 0, this.duplicates = 0, this.total = 0, this.imported = 0, this.books = const [], this.groups = const []});
-  final List<dynamic> bookIds;
+  final List<int> bookIds;
   final int added;
   final int existing;
   final List<dynamic> failures;
@@ -29,7 +29,7 @@ class LocalImportGroup {
   final bool needsTarget;
   final List<LocalImportVolume> volumes;
   final List<dynamic> books;
-  final List<dynamic> bookIds;
+  final List<int> bookIds;
   final List<dynamic> ids;
   final int count;
   final int total;
