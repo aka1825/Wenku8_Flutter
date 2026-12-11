@@ -19,7 +19,7 @@ class ListeningEnhancementPreference {
 class ListeningEnhancement {
   ListeningEnhancement({ListeningEnhancementPreference? preference, dynamic preferences, dynamic controller, dynamic enabled}) : preference = preference ?? const ListeningEnhancementPreference();
   ListeningEnhancementPreference preference;
-  Future<void> configure(dynamic value) async {
+  Future<void> configure(dynamic value, {dynamic audioSessionId, dynamic sessionId, dynamic enabled}) async {
     if (value is ListeningEnhancementPreference) preference = value;
   }
   Future<void> setPreference(ListeningEnhancementPreference value) async => preference = value;
