@@ -1,1 +1,19 @@
-// Stub added to restore compilation.
+import 'package:flutter/material.dart';
+
+// Stub added to restore compilation; skin picker is not implemented.
+class ReadingWidgetSkinPicker extends StatelessWidget {
+  const ReadingWidgetSkinPicker({super.key, this.skin, this.selected, this.value, this.onChanged, this.onSelected, this.onSkinChanged, this.size, this.data, this.snapshot, this.reduceMotion, this.enabled});
+  final dynamic skin;
+  final dynamic selected;
+  final dynamic value;
+  final dynamic onChanged;
+  final dynamic onSelected;
+  final dynamic onSkinChanged;
+  final dynamic size;
+  final dynamic data;
+  final dynamic snapshot;
+  final dynamic reduceMotion;
+  final dynamic enabled;
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
