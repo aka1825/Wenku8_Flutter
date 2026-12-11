@@ -13,7 +13,7 @@ class LocalScanCandidate {
 }
 
 class LocalScanResult {
-  const LocalScanResult({this.candidates = const [], this.books = const [], this.files = const [], this.documents = const [], this.entries = const [], this.snapshot, this.report, this.total = 0, this.scanned = 0, this.skipped = 0, this.errors = const [], this.notices = const [], this.directory, this.root, this.granted = false, this.unchanged = 0, this.changed = 0});
+  const LocalScanResult({this.candidates = const [], this.books = const [], this.files = const [], this.documents = const [], this.entries = const [], this.snapshot, this.report, this.total = 0, this.scanned = 0, this.skipped = 0, this.errors = const [], this.notices = const [], this.warnings = const [], this.directory, this.root, this.granted = false, this.unchanged = 0, this.changed = 0});
   final List<dynamic> candidates;
   final List<dynamic> books;
   final List<dynamic> files;
@@ -26,6 +26,7 @@ class LocalScanResult {
   final int skipped;
   final List<dynamic> errors;
   final List<dynamic> notices;
+  final List<dynamic> warnings;
   final dynamic directory;
   final dynamic root;
   final bool granted;
@@ -37,4 +38,4 @@ class LocalScanResult {
   int get length => candidates.length;
 }
 
-Future<LocalScanResult> scanLocalBooks({dynamic context, dynamic repository, dynamic directory, dynamic root, dynamic documents, dynamic snapshot, dynamic onProgress, dynamic existing, dynamic books, dynamic extensions, dynamic recursive, dynamic settings}) async => const LocalScanResult();
+Future<LocalScanResult> scanLocalBooks({dynamic context, dynamic repository, dynamic directory, dynamic root, dynamic documents, dynamic snapshot, dynamic selectedTokens, dynamic onProgress, dynamic existing, dynamic books, dynamic extensions, dynamic recursive, dynamic settings}) async => const LocalScanResult();
