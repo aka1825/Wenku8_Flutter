@@ -41,4 +41,4 @@ class LocalScanResult {
   int get length => candidates.length;
 }
 
-Future<LocalScanResult> scanLocalBooks({dynamic context, dynamic repository, dynamic directory, dynamic root, dynamic documents, dynamic snapshot, dynamic selectedTokens, dynamic linkText, dynamic importSource, dynamic onProgress, dynamic existing, dynamic books, dynamic extensions, dynamic recursive, dynamic settings}) async => const LocalScanResult();
+Future<LocalScanResult> scanLocalBooks({dynamic context, dynamic repository, dynamic directory, dynamic root, dynamic documents, dynamic snapshot, dynamic current, dynamic selectedTokens, dynamic linkText, dynamic importSource, dynamic onProgress, dynamic existing, dynamic books, dynamic extensions, dynamic recursive, dynamic settings}) async => const LocalScanResult();
