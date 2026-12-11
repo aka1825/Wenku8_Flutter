@@ -5,4 +5,4 @@ Future<Map<String, Uint8List>> renderReadingDesktopCards(dynamic value) async =>
 
 Future<void> warmReadingDesktopImages(dynamic value) async {}
 
-Future<Uint8List> renderReadingDesktopCard(dynamic card, dynamic skin) async => Uint8List(0);
+Future<Uint8List> renderReadingDesktopCard(dynamic card, dynamic skin, {dynamic brightness, dynamic pixelRatio, dynamic theme}) async => Uint8List(0);
