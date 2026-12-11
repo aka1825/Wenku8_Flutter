@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 // Stub added to restore compilation; desktop card is not implemented.
 class ReadingDesktopCard extends StatelessWidget {
-  const ReadingDesktopCard({super.key, this.size, this.skin, this.data, this.value, this.snapshot, this.stats, this.goal, this.dailyGoal, this.progress, this.book, this.novel, this.settings, this.theme, this.brightness, this.width, this.height, this.onTap, this.preview, this.reduceMotion, this.minutes, this.todayMinutes, this.streak, this.totalMinutes, this.quoteText, this.quoteSource, this.quoteCount, this.quote, this.title, this.subtitle});
+  const ReadingDesktopCard({super.key, this.size, this.skin, this.data, this.value, this.snapshot, this.stats, this.goal, this.dailyGoal, this.progress, this.book, this.novel, this.settings, this.theme, this.brightness, this.width, this.height, this.onTap, this.preview, this.reduceMotion, this.minutes, this.todayMinutes, this.streak, this.totalMinutes, this.quoteText, this.quoteSource, this.quoteCount, this.onQuoteTap, this.quote, this.title, this.subtitle});
   final dynamic size;
   final dynamic skin;
   final dynamic data;
@@ -29,6 +29,7 @@ class ReadingDesktopCard extends StatelessWidget {
   final dynamic quoteText;
   final dynamic quoteSource;
   final dynamic quoteCount;
+  final dynamic onQuoteTap;
   final dynamic quote;
   final dynamic title;
   final dynamic subtitle;
