@@ -1,1 +1,19 @@
-// Stub added to restore compilation.
+import 'package:flutter/material.dart';
+
+// Stub added to restore compilation; reading report is not implemented.
+class ReadingReportPage extends StatelessWidget {
+  const ReadingReportPage({super.key, this.repository, this.state, this.stats, this.snapshot, this.data, this.books, this.period, this.month, this.year, this.reduceMotion, this.onChanged});
+  final dynamic repository;
+  final dynamic state;
+  final dynamic stats;
+  final dynamic snapshot;
+  final dynamic data;
+  final dynamic books;
+  final dynamic period;
+  final dynamic month;
+  final dynamic year;
+  final dynamic reduceMotion;
+  final dynamic onChanged;
+  @override
+  Widget build(BuildContext context) => const Scaffold(body: SizedBox.shrink());
+}
