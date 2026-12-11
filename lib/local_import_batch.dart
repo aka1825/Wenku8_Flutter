@@ -39,4 +39,4 @@ class LocalImportGroup {
 
 List<LocalImportGroup> localImportGroups(dynamic books, dynamic bookIds) => const [];
 
-Future<LocalImportReport> importLocalDocuments({dynamic documents, dynamic files, dynamic paths, dynamic uris, dynamic sources, dynamic selections, dynamic selection, dynamic repository, dynamic importer, dynamic context, dynamic books, dynamic directory, dynamic onProgress, dynamic onChanged, dynamic prepare, dynamic preparer, dynamic settings, dynamic importFile}) async => const LocalImportReport();
+Future<LocalImportReport> importLocalDocuments({dynamic documents, dynamic files, dynamic paths, dynamic uris, dynamic sources, dynamic selections, dynamic selection, dynamic repository, dynamic importer, dynamic context, dynamic books, dynamic directory, dynamic onProgress, dynamic onChanged, dynamic prepare, dynamic preparer, dynamic settings, dynamic importFile, dynamic importSelection}) async => const LocalImportReport();
