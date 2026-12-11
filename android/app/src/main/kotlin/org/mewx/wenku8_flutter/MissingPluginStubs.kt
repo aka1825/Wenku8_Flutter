@@ -6,7 +6,7 @@ import io.flutter.embedding.engine.plugins.FlutterPlugin
 import java.io.File
 
 // Stubs added to restore compilation; these features are not implemented.
-internal const val MAX_ARCHIVE: Long = 512L * 1024L * 1024L
+const val MAX_ARCHIVE: Long = 512L * 1024L * 1024L
 
 class LanDiscoveryPlugin : FlutterPlugin {
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {}
