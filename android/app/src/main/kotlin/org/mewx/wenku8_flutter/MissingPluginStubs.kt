@@ -6,8 +6,6 @@ import io.flutter.embedding.engine.plugins.FlutterPlugin
 import java.io.File
 
 // Stubs added to restore compilation; these features are not implemented.
-const val MAX_ARCHIVE: Long = 512L * 1024L * 1024L
-
 class LanDiscoveryPlugin : FlutterPlugin {
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {}
     override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {}
@@ -58,6 +56,7 @@ internal class BookArchiveImport(private val root: File) {
     fun prepare(name: String, input: BookDocumentInput): Any? = null
     fun prepare(name: String, source: File): Any? = null
     companion object {
+        const val MAX_ARCHIVE: Long = 512L * 1024L * 1024L
         fun supported(display: String): Boolean = false
         fun limit(display: String): Long = 0L
     }
