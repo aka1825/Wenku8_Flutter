@@ -28,6 +28,7 @@ class LanReadingSync {
   final dynamic onReceived;
   final dynamic onHandoff;
   final LanHandoff handoff = LanHandoff();
+  Future<void> initialize() async {}
   void dispose() {}
 }
 
