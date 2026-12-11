@@ -17,19 +17,20 @@ class LanHandoffReceipt {
 }
 
 class LanHandoffMonitor extends StatelessWidget {
-  const LanHandoffMonitor({super.key, this.handoff, this.onContinue, this.onReceived, this.onDismiss, this.reduceMotion, required this.child});
+  const LanHandoffMonitor({super.key, this.handoff, this.onContinue, this.onReceived, this.onDismiss, this.reduceMotion, this.noticeWrapper, required this.child});
   final dynamic handoff;
   final dynamic onContinue;
   final dynamic onReceived;
   final dynamic onDismiss;
   final dynamic reduceMotion;
+  final dynamic noticeWrapper;
   final Widget child;
   @override
   Widget build(BuildContext context) => child;
 }
 
 class LanSendBookSheet extends StatelessWidget {
-  const LanSendBookSheet({super.key, this.sync, this.book, this.novel, this.state, this.repository, this.onSent, this.onClose, this.position});
+  const LanSendBookSheet({super.key, this.sync, this.book, this.novel, this.state, this.repository, this.onSent, this.onClose, this.position, this.reduceMotion});
   final dynamic sync;
   final dynamic book;
   final dynamic novel;
@@ -38,6 +39,7 @@ class LanSendBookSheet extends StatelessWidget {
   final dynamic onSent;
   final dynamic onClose;
   final dynamic position;
+  final dynamic reduceMotion;
   @override
   Widget build(BuildContext context) => const SizedBox.shrink();
 }
