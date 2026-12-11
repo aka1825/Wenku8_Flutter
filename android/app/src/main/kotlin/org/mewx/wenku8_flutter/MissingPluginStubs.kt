@@ -6,6 +6,8 @@ import io.flutter.embedding.engine.plugins.FlutterPlugin
 import java.io.File
 
 // Stubs added to restore compilation; these features are not implemented.
+internal const val MAX_ARCHIVE: Long = 512L * 1024L * 1024L
+
 class LanDiscoveryPlugin : FlutterPlugin {
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {}
     override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {}
@@ -26,7 +28,7 @@ class LanReadingConfigPlugin : FlutterPlugin {
     override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {}
 }
 
-class BookFolderScanner(private val activity: Activity) {
+internal class BookFolderScanner(private val activity: Activity) {
     fun canReadAll(): Boolean = false
     fun selectAll(): Any? = null
     fun info(): Any? = null
@@ -42,16 +44,16 @@ class BookFolderScanner(private val activity: Activity) {
     fun select(uri: Uri, flags: Int) {}
 }
 
-class BookPdfImport(private val activity: Activity, private val root: File) {
+internal class BookPdfImport(private val activity: Activity, private val root: File) {
     fun read(file: File, name: String): Any? = null
 }
 
-class BookMarkupImport(private val root: File, private val pdf: (File, String) -> Any?) {
+internal class BookMarkupImport(private val root: File, private val pdf: (File, String) -> Any?) {
     fun prepare(name: String, input: BookDocumentInput): Any? = null
     fun prepare(name: String, source: File): Any? = null
 }
 
-class BookArchiveImport(private val root: File) {
+internal class BookArchiveImport(private val root: File) {
     var documents: BookMarkupImport? = null
     fun prepare(name: String, input: BookDocumentInput): Any? = null
     fun prepare(name: String, source: File): Any? = null
