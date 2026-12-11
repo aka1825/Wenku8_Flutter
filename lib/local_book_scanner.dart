@@ -13,7 +13,7 @@ class LocalScanCandidate {
 }
 
 class LocalScanResult {
-  const LocalScanResult({this.candidates = const [], this.books = const [], this.files = const [], this.documents = const [], this.entries = const [], this.snapshot, this.report, this.total = 0, this.scanned = 0, this.skipped = 0, this.errors = const [], this.notices = const [], this.warnings = const [], this.directory, this.root, this.granted = false, this.unchanged = 0, this.changed = 0});
+  const LocalScanResult({this.candidates = const [], this.books = const [], this.files = const [], this.documents = const [], this.entries = const [], this.snapshot, this.report, this.total = 0, this.scanned = 0, this.skipped = 0, this.errors = const [], this.notices = const [], this.warnings = const [], this.changes = const [], this.directory, this.root, this.granted = false, this.unchanged = 0, this.changed = 0});
   final List<dynamic> candidates;
   final List<dynamic> books;
   final List<dynamic> files;
@@ -27,6 +27,7 @@ class LocalScanResult {
   final List<dynamic> errors;
   final List<dynamic> notices;
   final List<dynamic> warnings;
+  final List<dynamic> changes;
   final dynamic directory;
   final dynamic root;
   final bool granted;
