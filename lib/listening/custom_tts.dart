@@ -4,12 +4,12 @@ import 'dart:typed_data';
 class CustomSpeechConfig {
   const CustomSpeechConfig({this.namespace, this.voiceId, this.locale, this.endpoint, this.apiKey, this.model, this.voice, this.language});
   final String? namespace;
-  final String? voiceId;
-  final String? locale;
+  final dynamic voiceId;
+  final dynamic locale;
   final String? endpoint;
   final String? apiKey;
   final String? model;
-  final String? voice;
+  final dynamic voice;
   final String? language;
 }
 
@@ -26,7 +26,7 @@ class CustomSpeechSettings {
 
 class CustomSpeechClient {
   CustomSpeechClient({dynamic settings, dynamic client, dynamic endpoint});
-  Future<Uint8List> synthesize({dynamic text, dynamic config, dynamic settings, dynamic voice, dynamic voiceId, dynamic locale, dynamic language, dynamic rate, dynamic pitch, dynamic model, dynamic onProgress}) async => Uint8List(0);
+  Future<Uint8List> synthesize(dynamic config, dynamic text, dynamic options) async => Uint8List(0);
   Future<void> dispose() async {}
   void close() {}
 }
