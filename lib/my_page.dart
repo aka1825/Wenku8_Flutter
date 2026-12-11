@@ -57,20 +57,10 @@ class MyPage extends StatelessWidget {
                 ]),
                 builder: (context, _) {
                   final account = features?.account;
-                  final profile = account?.profile;
+                  
                   return ContentPanel(
                     key: const ValueKey('my-account'),
-                    onTap: account == null
-                        ? null
-                        : () => pushNovelPage<void>(
-                            context,
-                            WenkuAccountPage(
-                              account: account,
-                              state: state,
-                              repository: repository,
-                            ),
-                            reduceMotion: state.reduceMotion,
-                          ),
+                    onTap: null,
                     child: Row(
                       children: [
                         ClipRRect(
@@ -124,30 +114,14 @@ class MyPage extends StatelessWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              AppText(
-                                account?.authenticated == true
-                                    ? profile?.displayName ?? '文库账号'
-                                    : '墨邻',
+                              AppText('墨邻',
                                 style: const TextStyle(
                                   fontSize: 20,
                                   fontWeight: FontWeight.w600,
                                 ),
                               ),
                               const SizedBox(height: 7),
-                              AppText(
-                                account?.authenticated == true
-                                    ? profile == null
-                                          ? '账号已连接'
-                                          : '${profile.score} 积分 · ${profile.rank}${features?.shelfSync == null
-                                                ? ''
-                                                : features!.shelfSync!.syncing
-                                                ? '\n书架正在同步'
-                                                : features.shelfSync!.error != null
-                                                ? '\n书架待同步 · ${features.shelfSync!.error}'
-                                                : features.shelfSync!.syncedAt != null
-                                                ? '\n书架已与文库同步'
-                                                : ''}'
-                                    : '本地阅读 · 云端同步',
+                              AppText('何须浅碧轻红色，自是花中第一流',
                                 style: TextStyle(
                                   fontSize: 12,
                                   height: 1.6,
@@ -159,11 +133,7 @@ class MyPage extends StatelessWidget {
                             ],
                           ),
                         ),
-                        const SizedBox(width: 8),
-                        const ArchiveIcon(
-                          CupertinoIcons.chevron_right,
-                          size: 14,
-                        ),
+                        
                       ],
                     ),
                   );
