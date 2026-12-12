@@ -50,7 +50,7 @@ class _State extends State<CloudSyncSettingsPage> {
       await launchUrl(Uri.parse('https://www.dropbox.com/developers/apps'), mode: LaunchMode.externalApplication);
       return;
     }
-    await launchUrl(Uri.parse('https://www.dropbox.com/oauth2/authorize?client_id=$appkey&response_type=token'), mode: LaunchMode.externalApplication);
+    await launchUrl(Uri.parse('https://www.dropbox.com/oauth2/authorize?client_id=$appkey&response_type=token&redirect_uri=https://localhost'), mode: LaunchMode.externalApplication);
   }
   Future<void> _test() async {
     await _save();
